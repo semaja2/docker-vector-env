@@ -4,7 +4,7 @@ main() {
     local b64_config="${VECTOR_CONF_B64}"
     local print_config="${VECTOR_PRINT_CONF}"
 
-    if [ "${VECTOR_PRINT_ENV}"]; then
+    if [ "${VECTOR_PRINT_ENV}" ]; then
         env
     fi
 
@@ -15,7 +15,7 @@ main() {
     if [ "${print_config}" ]; then
         cat /etc/vector/vector.yaml
     fi
-    
+
     exec /usr/local/bin/vector
 }
 
